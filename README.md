@@ -1,6 +1,6 @@
 # k-search-highlight
 
-K0705 · 命中片段高亮 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0705 · 命中片段高亮 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 命中片段高亮定位器，扫描文本中全部不重叠查询词命中位置，返回命中次数与首个高亮偏移 [first_start, first_end)。
 
@@ -11,7 +11,7 @@ K0705 · 命中片段高亮 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import search_highlight;`：
 
 ```sh
-k add kense-labs/k-search-highlight --version "^0.1.0"
+k add kense-labs/k-search-highlight --version "^0.1.1"
 k lock
 k audit
 ```
