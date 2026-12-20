@@ -1,4 +1,4 @@
-namespace core;
+namespace search_highlight_core;
 
 import std;
 

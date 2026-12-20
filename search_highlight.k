@@ -1,7 +1,7 @@
 namespace search_highlight;
 
 import std;
-import .internal.core;
+import .internal.search_highlight_core;
 
 struct SpanResult {
     ok:          bool = false,
@@ -25,7 +25,7 @@ fn find_spans(text: const u8[:], needle: const u8[:]) -> SpanResult {
     var fe:   i64 = -1;
     var i:    i64 = 0;
     while i + needle.len <= text.len {
-        if core::match_at(text, i, needle) {
+        if search_highlight_core::match_at(text, i, needle) {
             if hits == 0 { fs = i; fe = i + needle.len; }
             hits += 1;
             i += needle.len;
