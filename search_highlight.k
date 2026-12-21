@@ -11,12 +11,12 @@ struct SpanResult {
     first_end:   i64  = -1,
 }
 
-fn highlight_diagnostic(rc: i64) -> const u8[:] {
+inline fn highlight_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "empty highlight query term";
 }
 
-fn find_spans(text: const u8[:], needle: const u8[:]) -> SpanResult {
+inline fn find_spans(text: const u8[:], needle: const u8[:]) -> SpanResult {
     if needle.len == 0 {
         return SpanResult { ok: false, rc: 1, hits: 0, first_start: -1, first_end: -1 };
     }
